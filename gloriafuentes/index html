@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flores</title>
+</head>
+<body>
+<header>
+    <h1>Flores</h1>
+</header>
+<main>
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium a nesciunt, iusto aliquid voluptas, repellat qui totam eius quas necessitatibus minima, assumenda dolorem aspernatur? Dolorem, corporis qui. Voluptatem, excepturi vero.</p>
+     <img src="img/imagen1.avif" alt="esta es la imagen de las flores">
+</main>
+    <section>
+        <h2>Nuestras Flores</h2>
+        <p>Descubre nuestra selección de flores frescas y hermosas.</p>
+        <img src="img/descarga.jpg" alt="flores frescas">
+    </section>
+
+    
+
+    <footer>
+        <ol>
+            <li><a href="https://www.facebook.com/flores">Facebook</a></li>
+            <li><a href="https://www.instagram.com/flores">Instagram</a></li>
+        </ol>
+        <p>&copy; 2023 Flores. All rights reserved.</p>
+    </footer>
+</body>
+</html>
